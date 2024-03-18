@@ -2,7 +2,7 @@
 
 
 # 아키텍처
-- 자세한 사항은 [아키텍처](https://github.com/AnneMayor/running-schedule/wiki/%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98)페이지를 확인해주세요.
+- 자세한 사항은 [아키텍처](https://github.com/AnneMayor/running-schedule/wiki/%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98) 페이지를 확인해주세요.
 
 
 # ERD
