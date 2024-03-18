@@ -2,13 +2,18 @@
 
 
 # 아키텍처
-- 자세한 사항은 
+- 자세한 사항은 [아키텍처 위키 페이지](https://github.com/AnneMayor/running-schedule/wiki/%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98)를 확인해주세요.
 
 
 # ERD
 
 
 # 서비스 flow
+## 배치
+
+## 사용자
+
+## 어드민
 
 
 # 테스트
