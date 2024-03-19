@@ -12,7 +12,7 @@
 
 
 # ERD
-
+![its_running_time_erd](https://github.com/AnneMayor/running-schedule-backend/assets/15176192/dea630ef-2b4b-4c33-8ccc-ba6b49b02810)
 
 # 서비스 flow
 ## 배치
